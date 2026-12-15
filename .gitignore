@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+figures/*.pdf
+figures/mlp_demo/
+.DS_Store
